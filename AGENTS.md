@@ -42,8 +42,9 @@ are independent: there is no shared history and nothing syncs automatically.
 - Casks install with `--adopt` so apps IT already installed don't abort the
   bootstrap.
 - There is no `~/.ssh/authorized_keys`.
-- Commit signing is off until the Snyk signing key is filled in (see the TODO
-  in `home/dot_config/git/config.tmpl`). Don't put the personal key back.
+- Commits are signed through 1Password (`op-ssh-sign`) with the
+  "Snyk laptop 2026-12" key in the Employee vault. The same key is the GitHub
+  SSH login key. Don't put the personal key back.
 - The hostname is managed by IT and is never set here.
 - `.zshrc` turns `extended_glob` off. Don't use `(#q...)` glob qualifiers or
   other extended-glob syntax in it.

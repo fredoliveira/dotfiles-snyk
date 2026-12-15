@@ -26,9 +26,8 @@
 [user]
   name = {{ .name }}
   email = {{ .email }}
-  # TODO: paste the Snyk signing key (the public key, from 1Password) here,
-  # then uncomment this line and the signing block at the bottom of this file.
-  # signingkey = ssh-ed25519 AAAA...
+  # Public half of the "Snyk laptop 2026-12" key in 1Password
+  signingkey = ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIMqz9tM/1G0Cxv5CecdNpLNM8AM33YaKf2r/NmwBwScD
 [push]
   default = simple
   autoSetupRemote = true
@@ -54,10 +53,10 @@
 	defaultBranch = main
 [rebase]
   autostash = true
-# Commit signing via 1Password (off until the signing key above is filled in)
-# [gpg]
-# 	format = ssh
-# [gpg "ssh"]
-# 	program = /Applications/1Password.app/Contents/MacOS/op-ssh-sign
-# [commit]
-# 	gpgsign = true
+# Commit signing via 1Password
+[gpg]
+	format = ssh
+[gpg "ssh"]
+	program = /Applications/1Password.app/Contents/MacOS/op-ssh-sign
+[commit]
+	gpgsign = true
