@@ -35,7 +35,9 @@ brew install \
 brew install --cask --adopt \
   1password \
   1password-cli \
+  claude \
   google-chrome \
+  grok-bot \
   grok-build-app \
   rectangle-pro \
   rex-app \
