@@ -1,4 +1,5 @@
 --glob=!vendor
+--glob=!.git
 --hidden
 --line-number
 --no-heading

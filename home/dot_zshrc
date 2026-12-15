@@ -2,7 +2,7 @@
 typeset -U path PATH
 
 export EDITOR="nvim"
-export PATH="/opt/homebrew/bin:$HOME/.local/bin:$HOME/.cargo/bin:$PATH"
+export PATH="/opt/homebrew/bin:$HOME/.local/bin:$PATH"
 
 # Emacs keybindings. zsh picks vi mode by default when $EDITOR contains "vi".
 bindkey -e
@@ -64,8 +64,11 @@ source $zsh_plugins
 # Full check when the dump is >24h old, otherwise trust the cache (-C).
 # compinit only rewrites the dump when completions changed, so touch it to
 # restart the 24h clock either way.
+# (A plain glob into an array: the [[ -n file(#q...) ]] form needs extended_glob,
+# which is off here, and is silently always true without it.)
 autoload -Uz compinit
-if [[ -n ${ZDOTDIR:-$HOME}/.zcompdump(#qN.mh+24) ]]; then
+zcompdump_stale=(${ZDOTDIR:-$HOME}/.zcompdump(N.mh+24))
+if (( $#zcompdump_stale )); then
   compinit && touch ${ZDOTDIR:-$HOME}/.zcompdump
 else
   compinit -C
@@ -85,11 +88,6 @@ eval "$(zoxide init zsh)"
 
 # Initialize mise
 eval "$(mise activate zsh)"
-
-# bun
-[ -s "$HOME/.bun/_bun" ] && source "$HOME/.bun/_bun"
-export BUN_INSTALL="$HOME/.bun"
-export PATH="$BUN_INSTALL/bin:$PATH"
 
 # starship
 eval "$(starship init zsh)"

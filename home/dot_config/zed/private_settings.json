@@ -94,7 +94,7 @@
   },
   "auto_install_extensions": {
     "astro": true,
-    "catpuccin-icons": true,
+    "catppuccin-icons": true,
     "color-highlight": true,
     "html": true,
     "zedokai": true

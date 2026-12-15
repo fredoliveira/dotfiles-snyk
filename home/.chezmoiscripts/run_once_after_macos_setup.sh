@@ -34,9 +34,9 @@ defaults write NSGlobalDomain "NSTableViewDefaultSizeMode" -int "1"
 # Tahoe BS
 defaults write NSGlobalDomain AppleReduceDesktopTinting -bool true
 
-# Screenshots: save to ~/Documents/sync/screenshots
-mkdir -p "$HOME/Documents/sync/screenshots"
-defaults write com.apple.screencapture location -string "$HOME/Documents/sync/screenshots"
+# Screenshots: save to ~/Documents/screenshots
+mkdir -p "$HOME/Documents/screenshots"
+defaults write com.apple.screencapture location -string "$HOME/Documents/screenshots"
 
 # Disable Tahoe desktop widgets
 defaults write com.apple.WindowManager StandardHideWidgets -bool true

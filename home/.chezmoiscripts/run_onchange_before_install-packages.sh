@@ -21,7 +21,6 @@ brew install \
   fd \
   eza \
   jq \
-  zstd \
   wget \
   btop \
   git \
@@ -32,8 +31,8 @@ brew install \
   neovim \
   starship
 
-# Casks
-brew install --cask \
+# Casks (--adopt takes over apps IT already installed instead of failing)
+brew install --cask --adopt \
   1password \
   1password-cli \
   rectangle-pro \
@@ -55,6 +54,7 @@ echo " Next steps:"
 echo "============================================"
 echo "  - Sign in to 1Password (desktop app)"
 echo "  - Enable 1Password SSH agent in app settings"
+echo "  - Add the Snyk signing key to ~/.config/git/config (see the TODO in the dotfiles repo)"
 echo "  - Run: gh auth login"
 echo "  - Run: claude /login"
 echo "  - Restart terminal for PATH changes to take effect"
