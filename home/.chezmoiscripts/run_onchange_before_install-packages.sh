@@ -39,6 +39,7 @@ brew install --cask --adopt \
   google-chrome \
   grok-bot \
   grok-build-app \
+  linear \
   obsidian \
   rectangle-pro \
   rex-app \
