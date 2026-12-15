@@ -1,0 +1,20 @@
+# Skip newer or system-specific unmatched options
+IgnoreUnknown AddKeysToAgent,UseKeychain
+
+Host *
+  ServerAliveInterval 60
+  ConnectTimeout 10
+  EscapeChar `
+  ControlMaster auto
+  ControlPersist 72000
+  ControlPath ~/.ssh/control-%h-%p-%r
+
+  # Keep the connection temporarily open by sending data every few minutes.
+  ServerAliveCountMax 6
+
+  # Allow storing passphrases in the macOS keychain
+  AddKeysToAgent yes
+  UseKeychain yes
+
+  # Use the 1password agent
+  IdentityAgent "~/Library/Group Containers/2BUA8C4S2C.com.1password/t/agent.sock"

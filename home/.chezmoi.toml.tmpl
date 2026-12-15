@@ -1,0 +1,6 @@
+{{- $reset_dock := promptBoolOnce . "reset_dock" "reset the dock" false -}}
+
+[data]
+  name = "Fred Oliveira"
+  email = "fred.oliveira@snyk.io"
+  reset_dock = {{ $reset_dock }}
