@@ -44,9 +44,6 @@ brew install --cask --adopt \
   slack \
   zed
 
-# Install fonts
-brew install --cask font-iosevka-nerd-font font-iosevka-term-nerd-font
-
 # Antidote for zsh
 [ -d "${ZDOTDIR:-$HOME}/.antidote" ] || git clone --depth=1 https://github.com/mattmc3/antidote.git "${ZDOTDIR:-$HOME}/.antidote"
 

@@ -1,0 +1,8 @@
+# OpenMono has no Homebrew cask, so fetch the release zip straight into the
+# per-user font folder. Normal-width styles only (the zip has 90 styles).
+["Library/Fonts/OpenMono"]
+    type = "archive"
+    url = "https://github.com/anomalyco/openmono/releases/download/v1.002/OpenMono-1.002.zip"
+    stripComponents = 2
+    exclude = ["**/*Condensed*", "**/*.woff2", "**/*.txt", "**/*.md"]
+    checksum.sha256 = "2b07d38113893d8cac6398ab05d27f360ab505d0a413eb1834df0da3ded1613b"
