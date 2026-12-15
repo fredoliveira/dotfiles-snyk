@@ -35,7 +35,10 @@ brew install \
 brew install --cask --adopt \
   1password \
   1password-cli \
+  google-chrome \
+  grok-build-app \
   rectangle-pro \
+  rex-app \
   slack \
   zed
 
